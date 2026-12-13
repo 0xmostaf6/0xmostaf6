@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Blue%20Team%20%7C%20SOC%20Analyst&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Blue Team SOC Analyst banner" />
+  <img src="banner.jpg" alt="Blue dragon — Blue Team SOC Analyst banner" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Mostafa Ahmed</h1>
