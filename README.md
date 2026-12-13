@@ -1,5 +1,13 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Blue%20Team%20%7C%20SOC%20Analyst&fontSize=32&fontColor=ffffff&animation=fadeIn" alt="Blue Team SOC Analyst banner" />
+</p>
+
 <h1 align="center">Hi 👋, I'm Mostafa Ahmed</h1>
 <h3 align="center">SOC Analyst | DFIR & Threat Hunting</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=SOC+Analyst+%F0%9F%9B%A1%EF%B8%8F;Threat+Hunting+%F0%9F%94%8E;Incident+Response+%F0%9F%9A%A8;Blue+Team+Operations+%F0%9F%92%99" alt="Animated SOC Analyst roles" />
+</p>
 
 <p align="center">
   Security Operations Center analyst focused on detecting, investigating, and responding to cyber threats.
@@ -13,7 +21,7 @@
 - 🔎 Hands-on experience with **Splunk, Elastic Stack (ELK), Wazuh, IBM QRadar, Microsoft Sentinel, and Cortex XDR**
 - 🧪 Building practical **SOC home labs** for detection engineering and log analysis
 - 🕵️ Background in **Digital Forensics & Incident Response (DFIR)**
-- 📜 Certified in **Digital Forensics** and **eCIR**
+- 📜 Certified in **eCTHP**, **eCIR**, and **eCDFP**
 - 🎓 Communication and Electronics Engineering graduate, Minya University
 - 🇪🇬 Based in Egypt
 
@@ -21,6 +29,14 @@
 
 - 📚 **[SOC & DFIR Labs](https://github.com/0xmostaf6/soc-dfir-labs)** — organized index of my SOC, DFIR, CyberDefenders, and threat-hunting labs
 - 📖 **[GitBook Write-ups](https://0xmostafa.gitbook.io/0xmostaf6/)** — full lab documentation and investigations
+
+### 📜 Certifications
+
+<p align="left">
+  <img src="https://img.shields.io/badge/eCTHP-Certified%20Threat%20Hunting%20Professional-1f6feb?style=for-the-badge" alt="eCTHP" />
+  <img src="https://img.shields.io/badge/eCIR-Certified%20Incident%20Responder-238636?style=for-the-badge" alt="eCIR" />
+  <img src="https://img.shields.io/badge/eCDFP-Certified%20Digital%20Forensics%20Professional-8957e5?style=for-the-badge" alt="eCDFP" />
+</p>
 
 ### 🧰 SOC Tools & Technologies
 
@@ -56,3 +72,7 @@
 - 📧 Email: mostafaahmedmostafa669@gmail.com
 - 🐦 Twitter/X: [@0xmostaf6](https://twitter.com/0xmostaf6)
 - 📸 Instagram: [@0xmostaf6](https://instagram.com/0xmostaf6)
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer&animation=fadeIn" alt="Blue Team footer banner" />
+</p>
