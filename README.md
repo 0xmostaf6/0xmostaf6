@@ -18,7 +18,7 @@
 ### 🛡️ About Me
 
 - 🔭 SOC Analyst specializing in **security monitoring, incident triage, and threat hunting**
-- 🔎 Hands-on experience with **Splunk, Elastic Stack (ELK), Wazuh, IBM QRadar, Microsoft Sentinel, and Cortex XDR**
+- 🔎 Hands-on experience with **Splunk, Elastic Stack (ELK), Wazuh, IBM QRadar, FortiSIEM, Microsoft Sentinel, and Cortex XDR**
 - 🧪 Building practical **SOC home labs** for detection engineering and log analysis
 - 🕵️ Background in **Digital Forensics & Incident Response (DFIR)**
 - 📜 Certified in **eCTHP**, **eCIR**, and **eCDFP**
@@ -45,6 +45,7 @@
   <img src="https://img.shields.io/badge/Elastic%20Stack-005571?style=for-the-badge&logo=elasticstack&logoColor=white" alt="Elastic Stack" />
   <img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge" alt="Wazuh" />
   <img src="https://img.shields.io/badge/IBM%20QRadar-052FAD?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM QRadar" />
+  <img src="https://img.shields.io/badge/FortiSIEM-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" alt="FortiSIEM" />
   <img src="https://img.shields.io/badge/Microsoft-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft" />
   <img src="https://img.shields.io/badge/Microsoft%20Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Sentinel" />
   <img src="https://img.shields.io/badge/Cortex%20XDR-FA582D?style=for-the-badge&logo=paloaltonetworks&logoColor=white" alt="Cortex XDR" />
